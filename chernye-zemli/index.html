@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Заповедник «Чёрные земли» — Калмыкия | Сайгак, тюльпановая степь, озеро Маныч-Гудило</title>
+<meta name="description" content="Государственный природный биосферный заповедник «Чёрные земли» в Республике Калмыкия — единственное в Европе место обитания сайгака, тюльпановая степь и водно-болотные угодья озера Маныч-Гудило. Экотропы, экскурсии, правила посещения.">
+<meta name="keywords" content="заповедник Чёрные земли, сайгак Калмыкия, Маныч-Гудило, биосферный заповедник, тюльпановая степь, экотуризм Калмыкия, Комсомольский, ЮНЕСКО, Рамсарское угодье">
+<meta property="og:title" content="Заповедник «Чёрные земли» — Республика Калмыкия">
+<meta property="og:description" content="Единственная в Европе популяция сайгака, тюльпановая степь и миллионы перелётных птиц озера Маныч-Гудило. Биосферный резерват ЮНЕСКО.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg/1920px-Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg">
+<meta name="theme-color" content="#123640">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F5EFE3; --sand-2:#EEE6D6; --paper:#FBF7EF;
+  --teal:#123640; --teal-2:#1C4C58; --teal-deep:#0D262C;
+  --terra:#C05A38; --terra-d:#A8492B;
+  --sun:#D8A23E; --sun-soft:rgba(216,162,62,.16);
+  --ink:#22201B; --mut:#5F5A50; --mut-2:#8C8576;
+  --line:#E3D9C6; --line-d:rgba(245,239,227,.16);
+  --display:'Fraunces',Georgia,serif; --body:'Manrope',system-ui,sans-serif;
+  --r:18px; --shadow:0 18px 48px -22px rgba(18,54,64,.55);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--terra);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.12;color:var(--teal);letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--body);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--body);font-weight:700;font-size:15px;cursor:pointer;padding:15px 30px;border:1.5px solid transparent;border-radius:999px;transition:.22s;line-height:1.2;text-align:center}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:var(--terra-d);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-out{background:transparent;color:var(--teal);border-color:var(--teal)}
+.btn-out:hover{background:var(--teal);color:#fff}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* демо-плашка */
+.demo-note{background:var(--teal-deep);color:#CBD8D5;text-align:center;font-size:12.5px;padding:9px 18px;line-height:1.5}
+.demo-note b{color:#fff}
+
+/* шапка поверх героя */
+.topnav{position:absolute;top:0;left:0;right:0;z-index:50;transition:.3s}
+.topnav.solid{position:fixed;background:rgba(13,38,44,.92);backdrop-filter:saturate(140%) blur(8px);box-shadow:0 6px 24px -12px rgba(0,0,0,.5)}
+.topnav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:13px;color:#fff}
+.brand .mark{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);border:1.5px solid rgba(216,162,62,.7);display:grid;place-items:center}
+.brand .mark svg{width:28px;height:28px}
+.brand .b1{font-family:var(--display);font-weight:600;font-size:18px;line-height:1.1}
+.brand .b2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#C7D3D0;margin-top:2px}
+.topnav .links{display:flex;align-items:center;gap:4px}
+.topnav .links a{color:#E4ECEA;font-size:14.5px;font-weight:600;padding:9px 14px;border-radius:999px;transition:.18s}
+.topnav .links a:hover{background:rgba(255,255,255,.12);color:#fff}
+.topnav .cta{background:var(--terra);color:#fff;padding:10px 20px;border-radius:999px;font-size:14.5px;font-weight:700;transition:.2s}
+.topnav .cta:hover{background:var(--terra-d)}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;
+  background:linear-gradient(180deg,rgba(13,38,44,.55) 0%,rgba(13,38,44,.12) 32%,rgba(13,38,44,.22) 55%,rgba(13,38,44,.86) 100%),
+  url("https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg/1920px-Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg") center 38%/cover no-repeat,#123640}
+.hero-in{padding:0 0 64px}
+.hero .kick{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:rgba(192,90,56,.9);padding:7px 16px;border-radius:999px}
+.hero h1{color:#fff;font-size:clamp(38px,6.4vw,76px);font-weight:600;margin-top:20px;max-width:15ch;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{font-style:italic;color:var(--sun)}
+.hero .sub{font-size:clamp(16px,2vw,19px);color:#EAF0EE;margin-top:18px;max-width:56ch}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero .cred{position:absolute;right:18px;bottom:14px;font-size:11px;color:rgba(255,255,255,.6)}
+
+/* лента-факт */
+.ribbon{background:var(--teal);color:#fff}
+.ribbon-in{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px 0}
+.rb{padding:26px 22px;border-right:1px solid rgba(255,255,255,.12)}
+.rb:last-child{border-right:0}
+.rb .v{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.6vw,44px);line-height:1;color:#fff}
+.rb .v small{font-size:.5em;color:var(--sun);font-weight:600}
+.rb .l{font-size:13.5px;color:#BFD0CC;margin-top:9px}
+
+/* секция */
+.section{padding:96px 0}
+.section.tight{padding:72px 0}
+.sec-head{max-width:760px}
+.sec-head h2{font-size:clamp(28px,4vw,46px);margin-top:16px}
+.sec-head .lead{font-size:17px;color:var(--mut);margin-top:16px}
+
+/* сплит: фото + текст */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;margin-top:8px}
+.split.rev{direction:rtl}.split.rev>*{direction:ltr}
+.split .ph{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.split .ph img{width:100%;height:100%;min-height:340px;object-fit:cover;transition:transform .9s ease}
+.split .ph:hover img{transform:scale(1.05)}
+.split .ph .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 20px 12px;font-size:11.5px;color:rgba(255,255,255,.82);background:linear-gradient(transparent,rgba(13,38,44,.8))}
+.split .txt h2{font-size:clamp(26px,3.4vw,40px)}
+.split .txt p{color:var(--mut);font-size:16px;margin-top:16px}
+.split .txt .mini{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px}
+.split .txt .mini .v{font-family:var(--display);font-weight:600;font-size:30px;color:var(--terra);line-height:1}
+.split .txt .mini .l{font-size:13px;color:var(--mut-2);margin-top:4px}
+
+/* галерея экосистем */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:200px;gap:16px;margin-top:42px}
+.gcard{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.gcard img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.gcard:hover img{transform:scale(1.07)}
+.gcard .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;color:#fff;background:linear-gradient(transparent 35%,rgba(13,38,44,.82));transition:.3s}
+.gcard .tag{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sun)}
+.gcard h3{color:#fff;font-size:21px;font-weight:600;margin-top:6px}
+.gcard p{font-size:13px;color:#D9E2E0;margin-top:4px}
+.g-w3{grid-column:span 3}.g-w2{grid-column:span 2}.g-w4{grid-column:span 4}
+.g-h2{grid-row:span 2}
+
+/* полноширинный фото-баннер */
+.band{position:relative;color:#fff;background-position:center;background-size:cover}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,38,44,.9),rgba(13,38,44,.45) 70%,rgba(13,38,44,.2))}
+.band-in{position:relative;padding:104px 0;max-width:620px}
+.band .eyebrow{color:var(--sun)}.band .eyebrow::before{background:var(--sun)}
+.band h2{color:#fff;font-size:clamp(28px,4vw,44px);margin-top:14px}
+.band p{color:#E7EEEC;font-size:16.5px;margin-top:16px}
+.band .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.band .chips span{font-size:13px;font-weight:600;color:#fff;border:1px solid rgba(255,255,255,.35);padding:7px 15px;border-radius:999px}
+.band .cred{position:absolute;right:18px;bottom:12px;font-size:11px;color:rgba(255,255,255,.55)}
+
+/* визит — шаги */
+.visit{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center;margin-top:8px}
+.visit .ph{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.visit .ph img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.visit .ph .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 12px;font-size:11.5px;color:rgba(255,255,255,.82);background:linear-gradient(transparent,rgba(13,38,44,.8))}
+.steps{counter-reset:s;margin-top:26px}
+.step{position:relative;padding:0 0 26px 62px;counter-increment:s}
+.step:last-child{padding-bottom:0}
+.step::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:-4px;width:44px;height:44px;border-radius:50%;background:var(--sun-soft);color:var(--terra);font-family:var(--display);font-weight:600;font-size:18px;display:grid;place-items:center}
+.step:not(:last-child)::after{content:"";position:absolute;left:21px;top:44px;bottom:6px;width:1.5px;background:var(--line)}
+.step h3{font-size:19px}
+.step p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.note{margin-top:8px;border-left:3px solid var(--terra);background:#fff;border-radius:0 12px 12px 0;padding:16px 22px;font-size:14.5px;color:var(--mut)}
+.note b{color:var(--teal)}
+
+/* faq */
+.faq{max-width:840px;margin:42px auto 0}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.qa summary{cursor:pointer;list-style:none;padding:20px 24px;font-family:var(--display);font-weight:600;font-size:18px;color:var(--teal);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary .pl{flex:0 0 auto;color:var(--terra);font-size:24px;line-height:1;transition:.25s}
+.qa[open] summary .pl{transform:rotate(45deg)}
+.qa p{font-size:15px;color:var(--mut);padding:0 24px 22px}
+
+/* контакты */
+.contacts-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;margin-top:42px;align-items:start}
+.req>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+.req span{color:var(--mut)}.req b{color:var(--teal);font-weight:700}
+.req i{color:var(--mut-2);font-style:italic;font-weight:500}
+.map-frame{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.map-frame iframe{width:100%;height:440px;border:0;display:block}
+.map-note{font-size:12.5px;color:var(--mut-2);padding:12px 16px}
+
+/* фотокредиты */
+.credits{background:var(--sand-2)}
+.credits h3{font-size:15px;color:var(--teal);letter-spacing:0}
+.credits ul{list-style:none;columns:2;column-gap:40px;margin-top:14px;font-size:12.5px;color:var(--mut)}
+.credits li{margin-bottom:7px;break-inside:avoid}
+.credits a{color:var(--terra);text-decoration:underline;text-underline-offset:2px}
+
+/* футер */
+footer{background:var(--teal-deep);color:#A9BDB9;padding:64px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+.foot-grid .t1{font-family:var(--display);font-weight:600;font-size:19px;color:#fff}
+.foot-grid p{font-size:13.5px;margin-top:12px;max-width:36ch}
+.foot-grid ul{list-style:none;margin-top:8px}
+.foot-grid li{font-size:14px;margin-top:9px}
+.foot-grid a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.foot-bottom{border-top:1px solid var(--line-d);margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px;color:#7E948F}
+
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+@media(max-width:980px){
+  .topnav .links{display:none}
+  .split,.visit-grid,.contacts-grid{grid-template-columns:1fr;gap:34px}
+  .split.rev{direction:ltr}
+  .ribbon-in{grid-template-columns:repeat(2,1fr)}
+  .rb:nth-child(2n){border-right:0}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .g-w3,.g-w2,.g-w4{grid-column:span 1}
+  .g-h2{grid-row:span 1}
+  .section{padding:68px 0}
+  .credits ul{columns:1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .wrap{padding:0 16px}
+  .ribbon-in{grid-template-columns:1fr}.rb{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .gal{grid-template-columns:1fr}
+  .req>div{grid-template-columns:1fr;gap:2px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{transition:none;opacity:1;transform:none}
+  .split .ph img,.gcard img{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-note"><b>DEMO-макет.</b> Фотографии — реальные снимки заповедника и калмыцкой степи с Викисклада (авторы и лицензии указаны в разделе «Фотографии»). Точная площадь, адрес и телефоны администрации, email, домен сайта, режим визит-центра и стоимость экскурсий — требуют уточнения у заповедника.</div>
+
+<nav class="topnav" id="topnav">
+  <div class="wrap topnav-in">
+    <a class="brand" href="#top" aria-label="Заповедник Чёрные земли">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M9 31c2-1 4-3 6-7 1-2 2-4 4-5 2-1 5-1 8 0 2 .8 4 .6 6-.4 1.4-.7 2.6-1.8 3.6-3.1.5-.7 1.6-.4 1.5.5-.2 2.3-1.3 4.4-3.2 5.8l1.6 4.2c.3.8-.6 1.5-1.3 1l-2.8-2c-1.4 2.6-3 5-4.8 6.9-.5.6-1.5.2-1.5-.6 0-1.4.2-2.8.6-4.1-2.4 1.2-5 1.8-7.7 1.8H9.8c-.9 0-1.2-1.2-.8-1.7z" fill="#F5EFE3"/>
+          <path d="M33 23c-1-2-1-4 0-6" stroke="#D8A23E" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="36.5" cy="20.5" r="1.3" fill="#D8A23E"/>
+        </svg>
+      </span>
+      <span>
+        <span class="b1">Чёрные земли</span>
+        <span class="b2">Биосферный заповедник · Калмыкия</span>
+      </span>
+    </a>
+    <div class="links">
+      <a href="#o-zapovednike">О заповеднике</a>
+      <a href="#sajgak">Сайгак</a>
+      <a href="#ekosistemy">Природа</a>
+      <a href="#manych">Маныч-Гудило</a>
+      <a href="#kak-posetit">Как посетить</a>
+    </div>
+    <a class="cta" href="#kak-posetit">Спланировать визит</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-in">
+    <span class="kick">Биосферный резерват ЮНЕСКО · с 1990 года</span>
+    <h1>Степь, где живёт <em>сайгак</em></h1>
+    <p class="sub">«Чёрные земли» — единственное в Европе место с дикой популяцией сайгака, весенняя тюльпановая степь и водно-болотные угодья озера Маныч-Гудило на великом пути птичьих миграций.</p>
+    <div class="hero-cta">
+      <a href="#kak-posetit" class="btn btn-terra">Спланировать визит</a>
+      <a href="#ekosistemy" class="btn btn-ghost">Природа заповедника</a>
+    </div>
+  </div>
+  <span class="cred">Фото: сайгак (Saiga tatarica) · Andrey Giljov / Wikimedia · CC BY-SA 4.0</span>
+</header>
+
+<section class="ribbon" aria-label="Заповедник в цифрах">
+  <div class="wrap ribbon-in">
+    <div class="rb reveal"><div class="v">1990</div><div class="l">год основания заповедника</div></div>
+    <div class="rb reveal"><div class="v">~121 900<small> га</small></div><div class="l">общая площадь (уточняется)</div></div>
+    <div class="rb reveal"><div class="v">1993</div><div class="l">биосферный резерват ЮНЕСКО</div></div>
+    <div class="rb reveal"><div class="v">2</div><div class="l">кластера: степь и Маныч-Гудило</div></div>
+  </div>
+</section>
+
+<section class="section" id="o-zapovednike">
+  <div class="wrap">
+    <div class="split">
+      <div class="ph reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Steppe_Family_by_Mashin_Rostislav.jpg/1920px-Steppe_Family_by_Mashin_Rostislav.jpg" alt="Семья лисиц в степи заповедника «Чёрные земли»" loading="lazy">
+        <span class="cap">Семья лисиц в заповеднике «Чёрные земли» · Rostislav Mashin / Wikimedia · CC BY-SA 4.0</span>
+      </div>
+      <div class="txt reveal">
+        <span class="eyebrow">О заповеднике</span>
+        <h2>Почему «Чёрные земли»</h2>
+        <p>Название родилось из самой природы места: малоснежные зимы оставляют степь тёмной, без снежного покрова. Веками эти земли служили зимним пастбищем кочевников, а сегодня это охраняемое сердце калмыцкой степи.</p>
+        <p>Заповедник создан в 1990 году и состоит из двух кластеров — степного участка «Чёрные земли», где сохраняют сайгака, и водно-болотного участка на озере Маныч-Гудило. Это особо охраняемая природная территория федерального значения.</p>
+        <div class="mini">
+          <div><div class="v">ЮНЕСКО</div><div class="l">биосферный резерват</div></div>
+          <div><div class="v">Рамсар</div><div class="l">угодье Маныч-Гудило</div></div>
+          <div><div class="v">КОТР</div><div class="l">ключевая орнитологическая территория</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="sajgak" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="split rev">
+      <div class="ph reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Saiga_tatarica_in_Chyornye_zemli_nature_reserve.jpg" alt="Сайгаки в заповеднике «Чёрные земли»" loading="lazy">
+        <span class="cap">Сайгаки в заповеднике «Чёрные земли» · Игорь Шпиленок / Wikimedia · CC BY-SA 3.0</span>
+      </div>
+      <div class="txt reveal">
+        <span class="eyebrow">Символ заповедника</span>
+        <h2>Сайгак — живой реликт ледниковой эпохи</h2>
+        <p>Степная антилопа с характерным подвижным «хоботком», который согревает и фильтрует воздух. Современник мамонта, переживший ледниковую эпоху. Способен развивать до 70–80 км/ч и преодолевать сотни километров в сезонных миграциях.</p>
+        <p>«Чёрные земли» — ядро охраны единственной в Европе дикой популяции вида. Патрулирование, учёты численности, мониторинг отёла и миграций, противодействие браконьерству — повседневная работа заповедника. Наблюдение за животными ведётся издалека, чтобы не тревожить стада.</p>
+        <div class="mini">
+          <div><div class="v">≈70 км/ч</div><div class="l">скорость бега</div></div>
+          <div><div class="v">№1</div><div class="l">в Европе по охране сайгака</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ekosistemy">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Природа и обитатели</span>
+      <h2>От тюльпановой степи до солёного озера</h2>
+      <p class="lead">На компактном пространстве уживаются полупустыня, степь и водно-болотные угодья — у каждой свои обитатели и сезонные чудеса.</p>
+    </div>
+    <div class="gal">
+      <div class="gcard g-w4 g-h2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/%D0%A1%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%E2%80%94_%D0%B3%D0%BE%D1%80%D0%B4%D0%BE%D1%81%D1%82%D1%8C_%D0%9A%D0%B0%D0%BB%D0%BC%D1%8B%D0%BA%D0%B8%D0%B8%21.jpg/1920px-%D0%A1%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BC_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD_%E2%80%94_%D0%B3%D0%BE%D1%80%D0%B4%D0%BE%D1%81%D1%82%D1%8C_%D0%9A%D0%B0%D0%BB%D0%BC%D1%8B%D0%BA%D0%B8%D0%B8%21.jpg" alt="Цветение диких тюльпанов в степи Калмыкии" loading="lazy">
+        <div class="ov"><span class="tag">Апрель</span><h3>Тюльпановая степь</h3><p>Короткое, но знаменитое весеннее цветение диких тюльпанов и ирисов</p></div>
+      </div>
+      <div class="gcard g-w2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Saiga_tatarica_tatarica_210252622.jpg/1920px-Saiga_tatarica_tatarica_210252622.jpg" alt="Сайгак в российской степи" loading="lazy">
+        <div class="ov"><span class="tag">Млекопитающие</span><h3>Сайгак</h3></div>
+      </div>
+      <div class="gcard g-w2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B%2C_%D0%B8%D1%80%D0%B8%D1%81%D1%8B.jpg/1920px-%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D1%8B%D0%B5_%D1%82%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD%D1%8B%2C_%D0%B8%D1%80%D0%B8%D1%81%D1%8B.jpg" alt="Краснокнижные тюльпаны и ирисы Кумо-Манычской степи" loading="lazy">
+        <div class="ov"><span class="tag">Флора</span><h3>Краснокнижные тюльпаны</h3></div>
+      </div>
+      <div class="gcard g-w2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Solonchak_at_Manych-Gudilo_Lake_near_the_village_of_Manychsky.jpg/1920px-Solonchak_at_Manych-Gudilo_Lake_near_the_village_of_Manychsky.jpg" alt="Солончаки у озера Маныч-Гудило" loading="lazy">
+        <div class="ov"><span class="tag">Ландшафт</span><h3>Солончаки</h3></div>
+      </div>
+      <div class="gcard g-w2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Manych-Gudilo_Lake_near_the_village_of_Manychsky%2C_Yashaltinsky_District%2C_Kalmykia%2C_Russia.jpg/1920px-Manych-Gudilo_Lake_near_the_village_of_Manychsky%2C_Yashaltinsky_District%2C_Kalmykia%2C_Russia.jpg" alt="Берег озера Маныч-Гудило" loading="lazy">
+        <div class="ov"><span class="tag">Вода</span><h3>Маныч-Гудило</h3></div>
+      </div>
+      <div class="gcard g-w2 reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Steppe_Family_by_Mashin_Rostislav.jpg/1920px-Steppe_Family_by_Mashin_Rostislav.jpg" alt="Лисята в степи заповедника" loading="lazy">
+        <div class="ov"><span class="tag">Обитатели</span><h3>Степные лисы</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background-image:linear-gradient(0deg,rgba(13,38,44,.2),rgba(13,38,44,.2)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Manych-Gudilo_coastline_%28normal_colours%29.jpg/1920px-Manych-Gudilo_coastline_%28normal_colours%29.jpg')" id="manych">
+  <div class="wrap band-in">
+    <span class="eyebrow">Водно-болотный кластер</span>
+    <h2>Озеро Маныч-Гудило</h2>
+    <p>Солёное реликтовое озеро — остаток древнего пролива между Каспийским и Чёрным морями. Его берега и острова лежат на важнейшем пути миграций птиц: весной и осенью здесь останавливаются гуси, утки, кулики и журавль-красавка, а на островах гнездятся крупные колонии. Водно-болотный участок заповедника имеет статус угодья международного значения.</p>
+    <div class="chips">
+      <span>Рамсарское угодье</span>
+      <span>Ключевая орнитологическая территория</span>
+      <span>Миграции птиц</span>
+      <span>Острова-колонии</span>
+    </div>
+  </div>
+  <span class="cred">Фото: Маныч-Гудило (филиал заповедника) · Отчиев Олег / Wikimedia · CC BY-SA 4.0</span>
+</section>
+
+<section class="visit section" id="kak-posetit">
+  <div class="wrap">
+    <div class="sec-head reveal" style="max-width:760px">
+      <span class="eyebrow">Как посетить</span>
+      <h2>Планируйте визит заранее</h2>
+      <p class="lead">Заповедник — охраняемая территория. Самостоятельный въезд в заповедную зону запрещён; посещение оформляется заранее и проходит в сопровождении сотрудников.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="ph reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Museum_of_Chyornye_Zemli_Nature_Reserve_03.jpg/1920px-Museum_of_Chyornye_Zemli_Nature_Reserve_03.jpg" alt="Музей заповедника «Чёрные земли»" loading="lazy">
+        <span class="cap">Музей заповедника «Чёрные земли» · Erokhin / Wikimedia · CC BY-SA 4.0</span>
+      </div>
+      <div class="reveal">
+        <div class="steps">
+          <div class="step">
+            <h3>Оставьте заявку</h3>
+            <p>Свяжитесь с администрацией или визит-центром, опишите состав группы, желаемый маршрут и даты. Сотрудники подскажут оптимальный сезон.</p>
+          </div>
+          <div class="step">
+            <h3>Согласуйте маршрут и пропуск</h3>
+            <p>Для посещения нужны разрешение и сопровождение сотрудника. Уточните требования к транспорту повышенной проходимости и экипировке.</p>
+          </div>
+          <div class="step">
+            <h3>Соблюдайте правила</h3>
+            <p>Не сходите с маршрута, не шумите, не оставляйте мусор, наблюдайте за животными на дистанции. Берегите степь — она восстанавливается медленно.</p>
+          </div>
+        </div>
+        <p class="note"><b>Заявки и вопросы о посещении</b> направляйте в администрацию заповедника. Контакты — в разделе ниже (в демо-макете требуют уточнения).</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <details class="qa reveal">
+        <summary>Можно ли приехать в заповедник самостоятельно?<span class="pl" aria-hidden="true">+</span></summary>
+        <p>Заповедная зона закрыта для свободного посещения. Попасть на территорию можно только по согласованию с администрацией, с оформленным разрешением и в сопровождении сотрудника. Часть программ проходит в визит-центре и на отведённых маршрутах.</p>
+      </details>
+      <details class="qa reveal">
+        <summary>Когда лучше всего приезжать?<span class="pl" aria-hidden="true">+</span></summary>
+        <p>Апрель — цветение тюльпановой степи; в этот и другие сезоны возможны наблюдения за сайгаком и птицами озера Маныч-Гудило. Оптимальные даты под конкретную цель подскажут сотрудники заповедника.</p>
+      </details>
+      <details class="qa reveal">
+        <summary>Гарантирована ли встреча с сайгаком?<span class="pl" aria-hidden="true">+</span></summary>
+        <p>Сайгак — дикое мигрирующее животное, поэтому встреча не гарантируется и зависит от сезона и погоды. Наблюдение ведётся издалека, чтобы не беспокоить стада.</p>
+      </details>
+      <details class="qa reveal">
+        <summary>Что такое озеро Маныч-Гудило?<span class="pl" aria-hidden="true">+</span></summary>
+        <p>Это солёное реликтовое озеро — остаток древнего пролива между Каспийским и Чёрным морями. Водно-болотный кластер заповедника на Маныч-Гудило имеет статус угодья международного значения и важен для миграций птиц.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="kontakty">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Контакты</span>
+      <h2>Администрация заповедника</h2>
+      <p class="lead">Администрация и визит-центр расположены в посёлке Комсомольский Черноземельского района Республики Калмыкия.</p>
+    </div>
+    <div class="contacts-grid">
+      <div class="req reveal">
+        <div><span>Адрес</span><b>Республика Калмыкия, Черноземельский р-н, пос.&nbsp;Комсомольский <i>(уточняется)</i></b></div>
+        <div><span>Телефон</span><b><i>требует уточнения</i></b></div>
+        <div><span>Электронная почта</span><b><i>требует уточнения</i></b></div>
+        <div><span>Визит-центр</span><b>Экскурсии и программы — по предварительной записи</b></div>
+        <div><span>Сайт</span><b><i>домен официального сайта требует уточнения</i></b></div>
+        <div><span>Режим</span><b>Заповедная зона — по согласованию; визит-центр — по записи</b></div>
+      </div>
+      <div class="map-frame reveal">
+        <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9%20%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%B7%D0%B5%D0%BC%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B0%D0%BB%D0%BC%D1%8B%D0%BA%D0%B8%D1%8F&amp;z=9" title="Карта: пос. Комсомольский, Черноземельский район, Республика Калмыкия" loading="lazy" allowfullscreen></iframe>
+        <div class="map-note">Яндекс.Карты · ориентир — пос. Комсомольский, Черноземельский район. Точная точка администрации уточняется.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="credits section tight" aria-label="Источники фотографий">
+  <div class="wrap">
+    <h3>Фотографии</h3>
+    <ul>
+      <li>Сайгак на водопое (заставка) — <i>Andrey Giljov</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Сайгаки в заповеднике «Чёрные земли» — <i>Игорь Шпиленок</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+      <li>Сайгак (Россия) — <i>Лариса Артемьева</i>, Wikimedia Commons, CC0</li>
+      <li>Семья лисиц в заповеднике «Чёрные земли» — <i>Rostislav Mashin</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Озеро Маныч-Гудило (берег) — <i>Отчиев Олег</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Озеро Маныч-Гудило / солончаки — <i>Nakonana</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Тюльпаны в степи Калмыкии — <i>S.katrinaH</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></li>
+      <li>Краснокнижные тюльпаны и ирисы (Кумо-Манычская степь) — <i>Екатерина Безуглова</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      <li>Музей заповедника «Чёрные земли» — <i>Erokhin</i>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="t1">Заповедник «Чёрные земли»</div>
+        <p>Государственный природный биосферный заповедник в Республике Калмыкия. Охрана степи, сайгака и водно-болотных угодий озера Маныч-Гудило с 1990 года.</p>
+      </div>
+      <div>
+        <div class="t1">Разделы</div>
+        <ul>
+          <li><a href="#o-zapovednike">О заповеднике</a></li>
+          <li><a href="#sajgak">Сайгак</a></li>
+          <li><a href="#ekosistemy">Природа и обитатели</a></li>
+          <li><a href="#manych">Озеро Маныч-Гудило</a></li>
+          <li><a href="#kak-posetit">Как посетить</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="t1">Статусы</div>
+        <ul>
+          <li>Биосферный резерват ЮНЕСКО</li>
+          <li>Рамсарское угодье (Маныч-Гудило)</li>
+          <li>Ключевая орнитологическая территория</li>
+          <li>ООПТ федерального значения</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Заповедник «Чёрные земли». Демо-макет.</span>
+      <span>Фото — Wikimedia Commons (CC); часть данных требует уточнения у заповедника</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // появление секций
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.14});
+    items.forEach(function(el){ io.observe(el); });
+  }
+  // фон навигации при скролле
+  var nav = document.getElementById('topnav');
+  var onScroll = function(){ if (window.scrollY > window.innerHeight*0.7) nav.classList.add('solid'); else nav.classList.remove('solid'); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+})();
+</script>
+</body>
+</html>

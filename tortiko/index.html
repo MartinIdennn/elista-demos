@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тортико — кондитерская в Элисте | Торты на заказ, пирожные, капкейки</title>
+<meta name="description" content="Тортико — сеть кондитерских в Элисте. Торты на заказ к дате с ценами онлайн. Пирожные, капкейки, подарочные наборы. 5 точек, ежедневно 09:00–20:00.">
+<meta name="keywords" content="торты на заказ Элиста, кондитерская Элиста, купить торт Элиста, капкейки Элиста, Тортико, пирожные Элиста, детские торты Элиста, свадебный торт Элиста">
+<meta property="og:title" content="Тортико — кондитерская в Элисте">
+<meta property="og:description" content="Выберите торт в витрине и закажите онлайн. 5 точек по Элисте, ежедневно 09:00–20:00.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=1600&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,600;0,700;1,600;1,700&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFF9F2; --milk:#FFFFFF; --choc:#46291D; --caramel:#D98E32; --caramel-d:#BC7621;
+  --cherry:#9C3D54; --line:#F0E2D2; --mut:#7E6052; --mut-2:#A98C7B;
+  --disp:'Vollkorn',serif; --body:'Mulish',system-ui,sans-serif;
+  --sh:0 8px 26px rgba(70,41,29,.08); --sh-2:0 20px 52px rgba(70,41,29,.14);
+  --r:18px; --r-lg:26px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--choc);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--caramel);color:#fff}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.14;letter-spacing:.005em;color:var(--choc)}
+h1 em,h2 em{font-style:italic;font-weight:600;color:var(--cherry)}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--caramel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--body);font-weight:700;font-size:15px;border:none;cursor:pointer;border-radius:999px;padding:15px 30px;line-height:1;transition:.25s cubic-bezier(.2,.7,.2,1)}
+.btn-caramel{background:var(--caramel);color:#fff;box-shadow:0 10px 26px rgba(217,142,50,.35)}
+.btn-caramel:hover{background:var(--caramel-d);transform:translateY(-2px);box-shadow:0 14px 32px rgba(217,142,50,.42)}
+.btn-soft{background:var(--milk);color:var(--choc);border:1px solid var(--line)}
+.btn-soft:hover{border-color:var(--caramel);transform:translateY(-2px);box-shadow:var(--sh)}
+.btn-choc{background:var(--choc);color:#fff}
+.btn-choc:hover{background:#33190f;transform:translateY(-2px)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.btn:focus-visible,.chip:focus-visible,.cart-btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid rgba(217,142,50,.5);outline-offset:2px}
+
+/* демо-плашка */
+.demo-note{background:var(--choc);color:#E8D5C6;text-align:center;font-size:12.5px;padding:8px 18px;line-height:1.5}
+.demo-note b{color:#fff}
+
+/* шапка */
+header{position:sticky;top:0;z-index:90;background:rgba(255,249,242,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+header.scrolled{background:rgba(255,255,255,.93);border-bottom-color:var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+.logo{display:flex;flex-direction:column;line-height:1.05}
+.logo .name{font-family:var(--disp);font-weight:700;font-size:27px;letter-spacing:.02em}
+.logo .name i{font-style:normal;color:var(--caramel)}
+.logo .sub{font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--mut-2)}
+.nav{display:flex;gap:26px}
+.nav a{font-size:14.5px;font-weight:600;color:var(--mut);transition:.15s}
+.nav a:hover{color:var(--caramel)}
+.head-actions{display:flex;align-items:center;gap:12px}
+.head-phone{font-weight:700;font-size:14.5px;white-space:nowrap}
+.head-phone span{display:block;font-size:11px;font-weight:600;color:var(--mut-2);letter-spacing:.04em}
+.head-ig{font-size:13.5px;font-weight:600;color:var(--cherry);white-space:nowrap}
+.head-ig:hover{text-decoration:underline}
+.cart-btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--body);font-weight:700;font-size:14px;background:var(--milk);border:1px solid var(--line);border-radius:999px;padding:10px 18px;cursor:pointer;transition:.2s;color:var(--choc)}
+.cart-btn:hover{border-color:var(--caramel);box-shadow:var(--sh)}
+.cart-count{min-width:21px;height:21px;border-radius:999px;background:var(--cherry);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 5px}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:620px;height:620px;right:-200px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(217,142,50,.14),transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:440px;height:440px;left:-180px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(156,61,84,.09),transparent 65%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.04fr .96fr;gap:54px;align-items:center;z-index:2}
+.hero-badges{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.hero-badges span{font-size:12.5px;font-weight:700;color:var(--choc);background:var(--milk);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.hero-badges span::before{content:"✦";color:var(--caramel);margin-right:7px;font-size:11px}
+.hero h1{font-size:clamp(38px,4.9vw,60px)}
+.hero .sub{font-size:18px;color:var(--mut);margin-top:22px;max-width:520px}
+.hero .sub b{color:var(--choc);font-weight:700}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-trust{margin-top:26px;font-size:13.5px;color:var(--mut);display:flex;align-items:center;gap:10px;max-width:520px}
+.hero-trust .stars{color:var(--caramel);letter-spacing:2px;flex:0 0 auto}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-photo{width:min(440px,100%);aspect-ratio:1/1.08;border-radius:54% 46% 52% 48%/47% 53% 47% 53%;background:url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=1600&q=80') center/cover no-repeat;box-shadow:var(--sh-2);border:10px solid var(--milk)}
+.tag-float{position:absolute;background:var(--milk);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh-2);padding:13px 17px;animation:bob 6s ease-in-out infinite}
+.tag-float b{display:block;font-size:13px;line-height:1.3}
+.tag-float span{font-size:12.5px;color:var(--cherry);font-weight:700}
+.tag-a{left:-4%;top:13%}
+.tag-b{right:-3%;bottom:11%;animation-delay:-3s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+
+/* лента статистики */
+.stats{background:var(--choc);color:var(--cream);padding:34px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.stat .v{font-family:var(--disp);font-weight:700;font-size:40px;line-height:1;color:#fff}
+.stat .v small{font-size:22px;color:var(--caramel)}
+.stat .l{font-size:13px;color:#CBB2A2;margin-top:7px;font-weight:600}
+
+/* волнистый крем — разделитель */
+.wave{display:block;width:100%;height:52px;margin-bottom:-1px}
+.wave svg{display:block;width:100%;height:100%}
+.wave-flip svg{transform:scaleY(-1)}
+
+/* секции */
+.section{padding:90px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto}
+.sec-head h2{font-size:clamp(28px,3.6vw,42px);margin-top:14px}
+.sec-head .lead{color:var(--mut);font-size:16.5px;margin-top:14px}
+
+/* витрина */
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:34px 0 6px}
+.chip{font-family:var(--body);font-weight:700;font-size:14px;color:var(--choc);background:var(--milk);border:1px solid var(--line);border-radius:999px;padding:10px 19px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--caramel);color:var(--caramel-d)}
+.chip.active{background:var(--choc);border-color:var(--choc);color:#fff}
+.grid-products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px}
+.pcard{display:flex;flex-direction:column;background:var(--milk);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;transition:.3s cubic-bezier(.2,.7,.2,1)}
+.pcard:hover{transform:translateY(-6px);box-shadow:var(--sh-2);border-color:transparent}
+.pimg{position:relative;aspect-ratio:1/0.92;background-color:var(--line);background-size:cover;background-position:center}
+.pbadge{position:absolute;top:13px;left:13px;font-size:11.5px;font-weight:700;letter-spacing:.05em;background:rgba(255,255,255,.95);color:var(--cherry);padding:6px 12px;border-radius:999px}
+.pbody{display:flex;flex-direction:column;gap:4px;padding:17px 18px 18px;flex:1}
+.pcat{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-2)}
+.pcard h3{font-size:18px;font-weight:700;line-height:1.3}
+.pvol{font-size:12.5px;color:var(--mut-2)}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px}
+.pprice{font-weight:700;font-size:16.5px;white-space:nowrap}
+.pprice span{display:block;font-size:11px;color:var(--mut-2);font-weight:600}
+.padd{font-size:13.5px;padding:11px 17px;box-shadow:none}
+.padd.added{background:var(--choc)}
+.catalog-note{font-size:13px;color:var(--mut-2);text-align:center;margin-top:30px;max-width:640px;margin-left:auto;margin-right:auto}
+
+/* сигнатурная лента «Как заказать» */
+.how{background:var(--milk)}
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px;position:relative}
+.how-grid::before{content:"";position:absolute;top:31px;left:12%;right:12%;border-top:2px dashed var(--line);z-index:0}
+.hstep{position:relative;z-index:1;text-align:center;padding:0 8px}
+.hstep .n{width:62px;height:62px;margin:0 auto;border-radius:50%;background:var(--cream);border:2px solid var(--caramel);color:var(--caramel-d);font-family:var(--disp);font-weight:700;font-size:26px;display:grid;place-items:center;box-shadow:var(--sh)}
+.hstep h3{font-size:19px;margin-top:18px}
+.hstep p{font-size:14px;color:var(--mut);margin-top:8px}
+.hstep p b{color:var(--choc)}
+.how-cta{text-align:center;margin-top:42px}
+.how-cta .note{font-size:13px;color:var(--mut-2);margin-top:13px}
+
+/* почему мы */
+.why-grid{display:grid;grid-template-columns:.94fr 1.06fr;gap:56px;align-items:center}
+.why-photo{aspect-ratio:4/4.5;border-radius:var(--r-lg) var(--r-lg) 50% 50%/var(--r-lg) var(--r-lg) 22% 22%;background:url('https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=1400&q=80') center/cover no-repeat;box-shadow:var(--sh-2);border:10px solid var(--milk)}
+.why h2{font-size:clamp(28px,3.4vw,40px);margin-top:14px}
+.why-list{display:flex;flex-direction:column;gap:8px;margin-top:28px}
+.witem{display:flex;gap:18px;padding:19px 20px;border-radius:var(--r);transition:.25s}
+.witem:hover{background:var(--milk);box-shadow:var(--sh)}
+.witem .dot{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:rgba(217,142,50,.14);color:var(--caramel-d);display:grid;place-items:center;font-size:18px}
+.witem h3{font-size:18px}
+.witem p{font-size:14.5px;color:var(--mut);margin-top:4px}
+
+/* отзывы */
+.reviews{background:var(--milk)}
+.rev-rating{display:flex;align-items:baseline;justify-content:center;gap:12px;margin-top:26px}
+.rev-rating .num{font-family:var(--disp);font-weight:700;font-size:46px}
+.rev-rating .of{font-size:14px;color:var(--mut)}
+.rev-rating .stars{color:var(--caramel);letter-spacing:3px;font-size:18px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.rcard{background:var(--cream);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;display:flex;flex-direction:column;transition:.3s}
+.rcard:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.rcard .stars{color:var(--caramel);letter-spacing:2px;font-size:14px}
+.rcard p{font-size:14.5px;margin-top:14px;flex:1}
+.rcard .who{display:flex;align-items:center;gap:12px;margin-top:18px}
+.rcard .ava{width:40px;height:40px;border-radius:50%;background:var(--cherry);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px;flex:0 0 auto}
+.rcard .who b{display:block;font-size:13.5px;line-height:1.3}
+.rcard .who span{font-size:12px;color:var(--mut-2)}
+.rev-note{font-size:12.5px;color:var(--mut-2);text-align:center;margin-top:26px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px;align-items:start}
+details{background:var(--milk);border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden}
+summary{list-style:none;cursor:pointer;font-weight:700;font-size:15px;padding:18px 48px 18px 22px;position:relative;transition:.2s}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:var(--disp);font-size:22px;color:var(--caramel);transition:.25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg);color:var(--cherry)}
+details p{font-size:14px;color:var(--mut);padding:0 22px 18px}
+
+/* заказ + контакты */
+.order{background:var(--milk)}
+.order-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:30px;margin-top:44px;align-items:stretch}
+.order-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px;display:flex;flex-direction:column}
+.order-card .ribbon{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--cherry);background:rgba(156,61,84,.08);border-radius:999px;padding:7px 14px;margin-bottom:20px;align-self:flex-start}
+.field{margin-bottom:15px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:14px;font-size:15px;font-family:var(--body);background:var(--milk);color:var(--choc);transition:.18s}
+.field textarea{resize:vertical;min-height:84px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--caramel);box-shadow:0 0 0 4px rgba(217,142,50,.14)}
+.form-note{font-size:12px;color:var(--mut-2);text-align:center;margin-top:13px}
+.order-ok{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 10px}
+.order-ok .ico{width:64px;height:64px;border-radius:50%;background:rgba(217,142,50,.16);color:var(--caramel-d);display:grid;place-items:center;margin-bottom:16px;font-size:30px;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.order-ok h3{font-size:22px}
+.order-ok p{color:var(--mut);font-size:14.5px;margin-top:10px;max-width:360px}
+.contact-col{display:flex;flex-direction:column;gap:18px}
+.contact-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px}
+.contact-card h3{font-size:19px;margin-bottom:14px}
+.contact-card li{list-style:none;font-size:14.5px;line-height:2;color:var(--mut)}
+.contact-card li b{color:var(--choc)}
+.contact-card a:hover{color:var(--caramel-d)}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.contact-actions .btn{padding:11px 20px;font-size:13.5px}
+.map-frame{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);min-height:280px;flex:1;box-shadow:var(--sh)}
+.map-frame iframe{width:100%;height:100%;min-height:280px;border:0;display:block}
+
+/* футер */
+footer{background:var(--choc);color:#CBB2A2;padding:64px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.25fr 1fr .8fr 1fr;gap:38px}
+footer .logo .name{color:#fff}
+footer .logo .sub{color:#9A7763}
+footer .about{font-size:14px;margin-top:14px;max-width:300px}
+footer h4{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+footer li{list-style:none;font-size:14px;line-height:2.1}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#9A7763}
+
+/* корзина */
+.shop-overlay{position:fixed;inset:0;background:rgba(70,41,29,.45);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.3s;z-index:125}
+.shop-overlay.on{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--cream);z-index:130;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(70,41,29,.25);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.cart-drawer.open{transform:none}
+.cart-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.cart-head h3{font-size:23px}
+.cart-x{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--milk);cursor:pointer;font-size:15px;color:var(--mut);transition:.2s}
+.cart-x:hover{color:var(--choc)}
+.cart-view{display:flex;flex-direction:column;flex:1;min-height:0}
+.cart-items{flex:1;overflow:auto;padding:6px 24px}
+.cart-row{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart-row .th{width:58px;height:58px;border-radius:14px;background-color:var(--line);background-size:cover;background-position:center;flex:0 0 auto}
+.cart-row .nm{font-weight:600;font-size:13.5px;line-height:1.35}
+.cart-row .pr{font-weight:700;font-size:13.5px;color:var(--cherry);margin-top:3px}
+.qty{display:flex;align-items:center;gap:2px;margin-left:auto}
+.qty button{width:28px;height:28px;border-radius:9px;border:1px solid var(--line);background:var(--milk);cursor:pointer;font-size:15px;color:var(--choc)}
+.qty b{min-width:26px;text-align:center;font-size:14px}
+.cart-rm{margin-left:6px;border:none;background:none;color:var(--mut-2);cursor:pointer;font-size:15px}
+.cart-empty{flex:1;display:none;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;color:var(--mut);padding:30px;font-size:15px}
+.cart-foot{padding:18px 24px 22px;border-top:1px solid var(--line)}
+.cart-total{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;color:var(--mut);margin-bottom:6px}
+.cart-total b{font-family:var(--disp);font-size:26px;color:var(--choc)}
+.cart-approx{font-size:11.5px;color:var(--mut-2);margin-bottom:13px}
+.cart-foot .btn{width:100%}
+.cart-checkout{display:none;flex-direction:column;flex:1;min-height:0;overflow:auto;padding:20px 24px}
+.cart-back{font-size:13.5px;font-weight:700;color:var(--mut);background:none;border:none;cursor:pointer;text-align:left;margin-bottom:16px;padding:0;font-family:var(--body)}
+.cart-back:hover{color:var(--choc)}
+.co-total{display:flex;justify-content:space-between;font-size:14.5px;color:var(--mut);padding:13px 0;margin-bottom:8px;border-top:1px solid var(--line)}
+.co-total b{font-family:var(--disp);font-size:20px;color:var(--choc)}
+.cart-ok{display:none;flex:1;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.cart-ok .ico{width:64px;height:64px;border-radius:50%;background:rgba(217,142,50,.16);color:var(--caramel-d);display:grid;place-items:center;margin-bottom:16px;font-size:30px;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.cart-ok h4{font-family:var(--disp);font-size:21px}
+.cart-ok p{color:var(--mut);font-size:14.5px;margin-top:10px;max-width:310px}
+
+@media(max-width:980px){
+  .grid-products{grid-template-columns:repeat(2,1fr);gap:14px}
+  .hero-grid,.why-grid,.order-grid{grid-template-columns:1fr}
+  .hero{padding:46px 0 64px}
+  .hero-visual{margin-top:14px}
+  .how-grid{grid-template-columns:repeat(2,1fr);gap:32px 20px}
+  .how-grid::before{display:none}
+  .rev-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .why-photo{max-width:440px;margin:0 auto}
+  .nav{display:none}
+  .head-ig{display:none}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:62px 0}
+}
+@media(max-width:600px){
+  .how-grid{grid-template-columns:1fr}
+  .grid-products{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .head-phone{display:none}
+  .foot-grid{grid-template-columns:1fr}
+  .order-card{padding:24px 20px}
+  .tag-a{left:0}
+  .tag-b{right:0}
+  .stat .v{font-size:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{transition:none;opacity:1;transform:none}
+  .tag-float{animation:none}
+  .order-ok .ico,.cart-ok .ico{animation:none}
+  .cart-drawer,.shop-overlay{transition:none}
+  .btn,.pcard,.rcard,.witem{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-note"><b>DEMO-макет</b> для «Тортико» · адреса точек, телефоны, Instagram — реальные · <b>каталог: цены ориентировочные</b> (реальный прайс уточняется у администратора) · фото — временные заглушки · в рабочей версии: реальный каталог с ценами и заявки администратору в Telegram</div>
+
+<header id="hdr">
+  <div class="wrap head-in">
+    <a href="#" class="logo" aria-label="Тортико — на главную"><span class="name">Тортик<i>о</i></span><span class="sub">кондитерская · Элиста</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#catalog">Витрина</a>
+      <a href="#how">Как заказать</a>
+      <a href="#why">Почему мы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#order">Заказать</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+79371920583">8 (937) 192-05-83<span>ежедневно 09:00–20:00</span></a>
+      <a class="head-ig" href="https://www.instagram.com/tortiko83/" target="_blank" rel="noopener">@tortiko83</a>
+      <button class="cart-btn" id="cartOpen" type="button" aria-label="Открыть корзину">Корзина <b class="cart-count" id="cartCount">0</b></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-badges reveal">
+        <span>5 точек в Элисте</span>
+        <span>4.7 — Restaurant Guru</span>
+        <span>Торт к вашей дате</span>
+      </div>
+      <h1 class="reveal" style="transition-delay:.06s">Выберите торт<br>и закажите <em>онлайн</em></h1>
+      <p class="sub reveal" style="transition-delay:.12s">Витрина с ценами — без звонков и ожидания ответа в директе. <b>Молочная девочка, Карамельная девочка, Черепашка</b> и ещё десятки вкусов на любой праздник.</p>
+      <div class="hero-cta reveal" style="transition-delay:.18s">
+        <a href="#catalog" class="btn btn-caramel">Смотреть витрину</a>
+        <a href="#order" class="btn btn-soft">Заказать торт</a>
+      </div>
+      <div class="hero-trust reveal" style="transition-delay:.24s">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span>4.7 из 5 — 53 отзыва на Restaurant Guru · Instagram @tortiko83 — 11 000 подписчиков</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal" style="transition-delay:.12s">
+      <div class="hero-photo" role="img" aria-label="Торт с ягодами — фото-заглушка"></div>
+      <div class="tag-float tag-a"><b>Молочная девочка</b><span>от 2 200 ₽ · хит</span></div>
+      <div class="tag-float tag-b"><b>Заказ к дате</b><span>за 3–5 дней</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Тортико в цифрах">
+  <div class="wrap stats-grid">
+    <div class="stat"><div class="v">5</div><div class="l">Точек по городу</div></div>
+    <div class="stat"><div class="v">11<small>к</small></div><div class="l">Подписчиков Instagram</div></div>
+    <div class="stat"><div class="v">4.7<small>★</small></div><div class="l">Рейтинг Restaurant Guru</div></div>
+    <div class="stat"><div class="v">53+</div><div class="l">Отзывов онлайн</div></div>
+  </div>
+</section>
+
+<section class="section" id="catalog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Витрина</span>
+      <h2>Сладкое — для <em>любого</em> повода</h2>
+      <p class="lead">Торты на заказ и в наличии, пирожные, капкейки и подарочные наборы. Выбирайте и оформляйте заказ — без звонков.</p>
+    </div>
+    <div class="chips reveal" id="chips" role="group" aria-label="Фильтр по категориям">
+      <button class="chip active" type="button" data-cat="*">Всё</button>
+      <button class="chip" type="button" data-cat="Торты на заказ">Торты на заказ</button>
+      <button class="chip" type="button" data-cat="Пирожные">Пирожные</button>
+      <button class="chip" type="button" data-cat="Капкейки">Капкейки</button>
+      <button class="chip" type="button" data-cat="Подарочные наборы">Подарочные наборы</button>
+    </div>
+    <div class="grid-products" id="productsGrid"></div>
+    <p class="catalog-note">Демо-каталог: цены — ориентировочные, уточняйте актуальные у администратора по телефону или в Instagram @tortiko83.</p>
+  </div>
+</section>
+
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,30 C120,58 240,2 360,30 C480,58 600,2 720,30 C840,58 960,2 1080,30 C1200,58 1320,2 1440,30 L1440,52 L0,52 Z"></path></svg></div>
+
+<section class="section how" id="how" style="padding-top:48px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Как заказать торт</span>
+      <h2>Четыре шага — и торт <em>к вашей дате</em></h2>
+      <p class="lead">Принимаем заказы за 3–5 дней до даты, для многоярусных и свадебных — за 7–10 дней.</p>
+    </div>
+    <div class="how-grid">
+      <div class="hstep reveal">
+        <div class="n" aria-hidden="true">1</div>
+        <h3>Выбираете</h3>
+        <p>Торт из витрины — <b>Молочная девочка, Карамельная девочка, Черепашка</b> — или свой повод: день рождения, свадьба, детский праздник.</p>
+      </div>
+      <div class="hstep reveal" style="transition-delay:.07s">
+        <div class="n" aria-hidden="true">2</div>
+        <h3>Согласовываем</h3>
+        <p>Администратор уточняет начинку, вес и оформление. Делаем и тематический дизайн — детский, свадебный, корпоративный.</p>
+      </div>
+      <div class="hstep reveal" style="transition-delay:.14s">
+        <div class="n" aria-hidden="true">3</div>
+        <h3>Готовим</h3>
+        <p>Торт на заказ — <b>за 3–5 дней</b>. Многоярусные и свадебные — за 7–10 дней: нужно время на согласование дизайна.</p>
+      </div>
+      <div class="hstep reveal" style="transition-delay:.21s">
+        <div class="n" aria-hidden="true">4</div>
+        <h3>Забираете</h3>
+        <p>В удобной из 5 точек: Клыкова 4, Пушкина 52Б, 8-й мкр. 61А, Ипподромная 47, бул. Бембеева 8. <b>Ежедневно 09:00–20:00.</b></p>
+      </div>
+    </div>
+    <div class="how-cta reveal">
+      <a href="#order" class="btn btn-caramel">Заказать торт к дате</a>
+      <p class="note">Пирожные, капкейки и часть тортов — всегда в наличии в точках, без предзаказа.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wave wave-flip" aria-hidden="true"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,30 C120,58 240,2 360,30 C480,58 600,2 720,30 C840,58 960,2 1080,30 C1200,58 1320,2 1440,30 L1440,52 L0,52 Z"></path></svg></div>
+
+<section class="section why" id="why">
+  <div class="wrap why-grid">
+    <div class="why-photo reveal" role="img" aria-label="Десерты на витрине — фото-заглушка"></div>
+    <div>
+      <span class="eyebrow reveal">Почему выбирают Тортико</span>
+      <h2 class="reveal">Удобно — от выбора<br>до <em>получения</em></h2>
+      <div class="why-list">
+        <div class="witem reveal">
+          <div class="dot" aria-hidden="true">✦</div>
+          <div><h3>Рядом с домом</h3><p>Клыкова, Пушкина, 8-й мкр., Ипподромная, Бембеева — хотя бы одна точка рядом с вами. Забирайте без лишней дороги.</p></div>
+        </div>
+        <div class="witem reveal" style="transition-delay:.06s">
+          <div class="dot" aria-hidden="true">❖</div>
+          <div><h3>Торт к вашей дате</h3><p>Принимаем заказы за 3–5 дней. Детские, свадебные, корпоративные — любой повод и любая тематика.</p></div>
+        </div>
+        <div class="witem reveal" style="transition-delay:.12s">
+          <div class="dot" aria-hidden="true">✧</div>
+          <div><h3>Цены и ассортимент видно сразу</h3><p>Больше не нужно писать в директ, чтобы узнать цену. Выбираете в витрине — оставляете заявку одним кликом.</p></div>
+        </div>
+        <div class="witem reveal" style="transition-delay:.18s">
+          <div class="dot" aria-hidden="true">✻</div>
+          <div><h3>Готовый подарок с собой</h3><p>Подарочные наборы, пирожные и капкейки всегда в наличии. Зайти и взять — без предзаказа.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,30 C120,58 240,2 360,30 C480,58 600,2 720,30 C840,58 960,2 1080,30 C1200,58 1320,2 1440,30 L1440,52 L0,52 Z"></path></svg></div>
+
+<section class="section reviews" id="reviews" style="padding-top:48px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Отзывы</span>
+      <h2>Что говорят <em>покупатели</em></h2>
+      <p class="lead">Темы из реальных отзывов с открытых площадок. Источники: Restaurant Guru, Яндекс.Карты.</p>
+    </div>
+    <div class="rev-rating reveal">
+      <span class="num">4.7</span>
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span class="of">53+ отзывов · Restaurant Guru</span>
+    </div>
+    <div class="rev-grid">
+      <article class="rcard reveal">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>«Торты всегда свежие, вкусные, сладкие. Пробовала „Молочную девочку" и „Карамельную девочку" — оба понравились. Постоянный клиент.»</p>
+        <div class="who"><span class="ava" aria-hidden="true">Г</span><span><b>Гость</b><span>Restaurant Guru</span></span></div>
+      </article>
+      <article class="rcard reveal" style="transition-delay:.07s">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>«Консультант помогла выбрать подарочный набор с доставкой на дом. Удобно, что всё в одном месте — и торт, и кофе.»</p>
+        <div class="who"><span class="ava" aria-hidden="true">П</span><span><b>Покупатель</b><span>Яндекс.Карты</span></span></div>
+      </article>
+      <article class="rcard reveal" style="transition-delay:.14s">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>«Всегда свежая и вкусная продукция по приемлемой цене. Захожу и для себя, и на подарок.»</p>
+        <div class="who"><span class="ava" aria-hidden="true">К</span><span><b>Постоянный клиент</b><span>Яндекс.Карты</span></span></div>
+      </article>
+    </div>
+    <p class="rev-note">Тексты пересказаны по снипетам открытых площадок — формулировки могут отличаться от оригинала.</p>
+  </div>
+</section>
+
+<div class="wave wave-flip" aria-hidden="true"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,30 C120,58 240,2 360,30 C480,58 600,2 720,30 C840,58 960,2 1080,30 C1200,58 1320,2 1440,30 L1440,52 L0,52 Z"></path></svg></div>
+
+<section class="section" id="faq" style="padding-top:48px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Вопросы и ответы</span>
+      <h2>Частые <em>вопросы</em></h2>
+    </div>
+    <div class="faq-grid reveal">
+      <details>
+        <summary>За сколько дней нужно заказывать торт?</summary>
+        <p>Рекомендуем за 3–5 дней до даты. Для многоярусных и свадебных тортов — за 7–10 дней: нужно время на согласование дизайна.</p>
+      </details>
+      <details>
+        <summary>Есть ли доставка?</summary>
+        <p>У Тортико 5 точек по всей Элисте — скорее всего, одна из них рядом с вами. Доставку уточняйте у администратора по телефону или в Instagram @tortiko83.</p>
+      </details>
+      <details>
+        <summary>Можно ли заказать торт с индивидуальным дизайном?</summary>
+        <p>Да. Принимаем заказы с тематическим оформлением — для детских праздников, свадеб, корпоративов. Детали обсуждаются при заказе.</p>
+      </details>
+      <details>
+        <summary>Как оформить заказ?</summary>
+        <p>Оставьте заявку в витрине или через форму на сайте, позвоните по телефону или напишите в Instagram @tortiko83. Администратор уточнит все детали и подтвердит заказ.</p>
+      </details>
+      <details>
+        <summary>Есть ли торты без предзаказа?</summary>
+        <p>Пирожные, капкейки и часть тортов — всегда в наличии в точках. Можно прийти и взять прямо сейчас. Торты на заказ с конкретным дизайном — готовим под дату.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 52" preserveAspectRatio="none"><path fill="#FFFFFF" d="M0,30 C120,58 240,2 360,30 C480,58 600,2 720,30 C840,58 960,2 1080,30 C1200,58 1320,2 1440,30 L1440,52 L0,52 Z"></path></svg></div>
+
+<section class="section order" id="order" style="padding-top:48px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Заказ и контакты</span>
+      <h2>Заказать торт <em>к празднику</em></h2>
+      <p class="lead">Оставьте заявку — мы свяжемся, уточним детали и подтвердим заказ. Принимаем заказы за 3–5 дней до даты.</p>
+    </div>
+    <div class="order-grid">
+      <div class="order-card reveal">
+        <span class="ribbon">Заявка не потеряется — ответим в течение часа</span>
+        <form id="orderForm">
+          <div class="frow">
+            <div class="field"><label for="oname">Ваше имя</label><input id="oname" type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" required></div>
+            <div class="field"><label for="ophone">Телефон</label><input id="ophone" type="tel" name="phone" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="odate">К какой дате нужен торт</label><input id="odate" type="date" name="date" required></div>
+            <div class="field"><label for="oreason">Повод</label><select id="oreason" name="reason">
+              <option>День рождения</option>
+              <option>Свадьба</option>
+              <option>Детский праздник</option>
+              <option>Юбилей</option>
+              <option>Корпоратив</option>
+              <option>Просто так</option>
+            </select></div>
+          </div>
+          <div class="field"><label for="owish">Пожелания</label><textarea id="owish" name="wish" placeholder="Вкус, вес, тематика оформления — всё, что важно"></textarea></div>
+          <button type="submit" class="btn btn-caramel" style="width:100%">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+        </form>
+        <div class="order-ok" id="orderOk">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>Заявка отправлена!</h3>
+          <p>В рабочей версии заявка мгновенно приходит администратору в <b>Telegram</b>, а вам — подтверждение с деталями. Ни одна заявка не потеряется — даже ночью или в праздник.</p>
+        </div>
+      </div>
+      <div class="contact-col reveal" style="transition-delay:.08s">
+        <div class="contact-card">
+          <h3>5 точек в Элисте</h3>
+          <ul>
+            <li><b>Ул. Ю. Клыкова, 4</b> · ул. Пушкина, 52Б · 8-й мкр., 61А · ул. Ипподромная, 47 · бул. Бембеева, 8</li>
+            <li>Ежедневно <b>09:00–20:00</b></li>
+            <li><a href="tel:+79371920583"><b>8 (937) 192-05-83</b></a> · <a href="tel:+79615400583"><b>8 (961) 540-05-83</b></a></li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn-choc" href="https://wa.me/79371920583" target="_blank" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn btn-soft" href="https://www.instagram.com/tortiko83/" target="_blank" rel="noopener">Instagram @tortiko83</a>
+          </div>
+        </div>
+        <div class="map-frame">
+          <iframe loading="lazy" title="Точки Тортико на карте Элисты" src="https://yandex.ru/map-widget/v1/?mode=search&amp;text=%D0%A2%D0%BE%D1%80%D1%82%D0%B8%D0%BA%D0%BE%20%D0%AD%D0%BB%D0%B8%D1%81%D1%82%D0%B0%20%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F&amp;z=13"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#" class="logo"><span class="name">Тортик<i>о</i></span><span class="sub">кондитерская · Элиста</span></a>
+        <p class="about">Кондитерская «Тортико» — торты на заказ, пирожные и капкейки в Элисте. 5 точек по городу, свежая выпечка каждый день.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>г. Элиста — 5 точек (Клыкова, Пушкина, 8-й мкр., Ипподромная, Бембеева)</li>
+          <li><a href="tel:+79371920583">8 (937) 192-05-83</a></li>
+          <li><a href="tel:+79615400583">8 (961) 540-05-83</a></li>
+          <li><a href="https://wa.me/79371920583" target="_blank" rel="noopener">WhatsApp — написать</a></li>
+          <li><a href="https://www.instagram.com/tortiko83/" target="_blank" rel="noopener">Instagram @tortiko83</a></li>
+          <li>Ежедневно 09:00–20:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="#catalog">Витрина</a></li>
+          <li><a href="#how">Как заказать</a></li>
+          <li><a href="#why">Почему мы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#order">Заказать торт</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Заказ торта</h4>
+        <ul>
+          <li>Оставьте заявку — уточним детали и подберём лучший вариант для вашего праздника.</li>
+          <li><a href="#order" class="btn btn-caramel" style="margin-top:10px;padding:12px 22px;font-size:13.5px">Заказать к дате</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Тортико. Демо-макет.</span>
+      <span>Сайт-демо · цены ориентировочные, уточняйте у администратора</span>
+    </div>
+  </div>
+</footer>
+
+<div class="shop-overlay" id="shopOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Корзина">
+  <div class="cart-head"><h3>Ваш заказ</h3><button class="cart-x" id="cartClose" type="button" aria-label="Закрыть корзину">✕</button></div>
+  <div class="cart-view" id="cartView">
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>Пока пусто. Выберите торт или пирожное — добавьте в корзину.</span><button class="btn btn-caramel" id="goCatalog" type="button">Открыть витрину</button></div>
+    <div class="cart-foot" id="cartFoot">
+      <div class="cart-total"><span>Итого</span><b id="cartTotal"></b></div>
+      <p class="cart-approx">Сумма ориентировочная — администратор подтвердит итог при заказе</p>
+      <button class="btn btn-caramel" id="toCheckout" type="button">Оформить заказ</button>
+    </div>
+  </div>
+  <form class="cart-checkout" id="checkoutForm">
+    <button class="cart-back" id="coBack" type="button">← Назад к заказу</button>
+    <div class="field"><label for="coname">Ваше имя</label><input id="coname" type="text" placeholder="Как к вам обращаться" autocomplete="name" required></div>
+    <div class="field"><label for="cophone">Телефон</label><input id="cophone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required></div>
+    <div class="field"><label for="coway">Как получить заказ</label><select id="coway">
+      <option>Самовывоз — ул. Ю. Клыкова, 4</option>
+      <option>Самовывоз — ул. Пушкина, 52Б</option>
+      <option>Самовывоз — 8-й мкр., 61А</option>
+      <option>Самовывоз — ул. Ипподромная, 47</option>
+      <option>Самовывоз — бул. Бембеева, 8</option>
+      <option>Доставка (уточнить у администратора)</option>
+    </select></div>
+    <div class="co-total"><span>Итого, ориентировочно</span><b id="coTotal"></b></div>
+    <button type="submit" class="btn btn-caramel" style="width:100%">Подтвердить заказ</button>
+    <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+  </form>
+  <div class="cart-ok" id="cartOk">
+    <div class="ico" aria-hidden="true">✓</div>
+    <h4>Заказ принят!</h4>
+    <p>Это демо — заказ никуда не отправился. В рабочей версии заявка придёт администратору в <b>Telegram</b> с деталями вашего заказа.</p>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var ITEMS=[
+    {id:"tort-molochnaya",name:"Молочная девочка",cat:"Торты на заказ",price:2200,volume:"от 1 кг",badge:"Хит",img:"https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80"},
+    {id:"tort-karamel",name:"Карамельная девочка",cat:"Торты на заказ",price:2400,volume:"от 1 кг",badge:"Популярное",img:"https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80"},
+    {id:"tort-cherepashka",name:"Черепашка",cat:"Торты на заказ",price:2300,volume:"от 1 кг",img:"https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?w=600&q=80"},
+    {id:"tort-detskiy",name:"Детский торт",cat:"Торты на заказ",price:2500,volume:"от 1 кг",img:"https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&q=80"},
+    {id:"tort-svadebniy",name:"Свадебный торт",cat:"Торты на заказ",price:4000,volume:"от 2 кг",img:"https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=600&q=80"},
+    {id:"pirozhnoe-chizkeyk",name:"Чизкейк",cat:"Пирожные",price:120,volume:"1 шт",badge:"Хит",img:"https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600&q=80"},
+    {id:"pirozhnoe-ekler",name:"Эклер",cat:"Пирожные",price:80,volume:"1 шт",img:"https://images.unsplash.com/photo-1579697096985-41fe1430e5df?w=600&q=80"},
+    {id:"pirozhnoe-makaron",name:"Макарон",cat:"Пирожные",price:90,volume:"1 шт",img:"https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?w=600&q=80"},
+    {id:"kapkeyk-klassik",name:"Капкейк классический",cat:"Капкейки",price:100,volume:"1 шт",img:"https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&q=80"},
+    {id:"kapkeyk-nabor",name:"Набор капкейков",cat:"Капкейки",price:900,volume:"12 шт",badge:"Выгодно",img:"https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&q=80"},
+    {id:"nabor-sladkiy",name:"Сладкий набор «Праздник»",cat:"Подарочные наборы",price:1500,volume:"около 600 г",badge:"Подарок",img:"https://images.unsplash.com/photo-1549312166-93e58ab5e8a1?w=600&q=80"},
+    {id:"nabor-mini",name:"Мини-набор десертов",cat:"Подарочные наборы",price:800,volume:"около 300 г",img:"https://images.unsplash.com/photo-1549312166-93e58ab5e8a1?w=600&q=80"}
+  ];
+  var P={};ITEMS.forEach(function(p){P[p.id]=p});
+  function $(id){return document.getElementById(id)}
+  function money(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₽'}
+
+  /* витрина */
+  var grid=$('productsGrid');
+  grid.innerHTML=ITEMS.map(function(p,i){
+    var badge=p.badge?'<span class="pbadge">'+p.badge+'</span>':'';
+    var d=i%4?' style="transition-delay:.0'+(i%4)*6+'s"':'';
+    return '<div class="pcard reveal" data-cat="'+p.cat+'"'+d+'>'
+      +'<div class="pimg" style="background-image:url(\''+p.img+'\')">'+badge+'</div>'
+      +'<div class="pbody"><span class="pcat">'+p.cat+'</span><h3>'+p.name+'</h3><span class="pvol">'+p.volume+'</span>'
+      +'<div class="prow"><div class="pprice">от '+money(p.price)+'<span>цена ориентировочная</span></div>'
+      +'<button class="btn btn-caramel padd" type="button" data-id="'+p.id+'">В корзину</button></div></div></div>';
+  }).join('');
+
+  /* фильтр-чипы */
+  var chips=document.querySelectorAll('.chip');
+  chips.forEach(function(ch){ch.addEventListener('click',function(){
+    chips.forEach(function(c){c.classList.remove('active')});ch.classList.add('active');
+    var cat=ch.getAttribute('data-cat');
+    document.querySelectorAll('.pcard').forEach(function(card){
+      card.style.display=(cat==='*'||card.getAttribute('data-cat')===cat)?'':'none';
+    });
+  })});
+
+  /* корзина */
+  var KEY='cart_tortiko_bespoke',cart={};
+  try{cart=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){cart={}}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+  var drawer=$('cartDrawer'),ov=$('shopOverlay');
+  function count(){var c=0,k;for(k in cart)c+=cart[k];$('cartCount').textContent=c}
+  function total(){var t=0,k;for(k in cart)if(P[k])t+=P[k].price*cart[k];return t}
+  function view(name){
+    $('cartView').style.display=name==='items'?'flex':'none';
+    $('checkoutForm').style.display=name==='form'?'flex':'none';
+    $('cartOk').style.display=name==='ok'?'flex':'none';
+  }
+  function render(){
+    var html='',n=0,k;
+    for(k in cart){var p=P[k];if(!p)continue;n++;
+      html+='<div class="cart-row" data-id="'+k+'"><div class="th" style="background-image:url(\''+p.img+'\')"></div><div><div class="nm">'+p.name+'</div><div class="pr">от '+money(p.price)+'</div></div><div class="qty"><button type="button" data-act="dec" aria-label="Меньше">−</button><b>'+cart[k]+'</b><button type="button" data-act="inc" aria-label="Больше">+</button></div><button type="button" class="cart-rm" data-act="rm" aria-label="Убрать из корзины">✕</button></div>';
+    }
+    $('cartItems').innerHTML=html;
+    $('cartEmpty').style.display=n?'none':'flex';
+    $('cartFoot').style.display=n?'block':'none';
+    $('cartTotal').textContent=money(total());
+  }
+  function openCart(){render();view('items');drawer.classList.add('open');ov.classList.add('on');document.body.style.overflow='hidden'}
+  function closeCart(){drawer.classList.remove('open');ov.classList.remove('on');document.body.style.overflow=''}
+  $('cartOpen').addEventListener('click',openCart);
+  $('cartClose').addEventListener('click',closeCart);
+  ov.addEventListener('click',closeCart);
+  $('goCatalog').addEventListener('click',function(){closeCart();var c=$('catalog');if(c)c.scrollIntoView({behavior:'smooth'})});
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeCart()});
+  function add(id){cart[id]=(cart[id]||0)+1;save();count()}
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.padd');
+    if(b){add(b.getAttribute('data-id'));b.classList.add('added');b.textContent='Добавлено ✓';
+      setTimeout(function(){b.classList.remove('added');b.textContent='В корзину'},1200)}
+  });
+  $('cartItems').addEventListener('click',function(e){
+    var btn=e.target.closest('button');if(!btn)return;
+    var row=e.target.closest('.cart-row');if(!row)return;
+    var id=row.getAttribute('data-id'),act=btn.getAttribute('data-act');
+    if(act==='inc')cart[id]++;
+    if(act==='dec'){cart[id]--;if(cart[id]<1)delete cart[id]}
+    if(act==='rm')delete cart[id];
+    save();count();render();
+  });
+  $('toCheckout').addEventListener('click',function(){$('coTotal').textContent=money(total());view('form')});
+  $('coBack').addEventListener('click',function(){view('items')});
+  $('checkoutForm').addEventListener('submit',function(e){e.preventDefault();cart={};save();count();view('ok')});
+  count();
+
+  /* форма заказа торта к дате */
+  var odate=$('odate'),min=new Date();
+  min.setDate(min.getDate()+3);
+  odate.min=min.toISOString().slice(0,10);
+  $('orderForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    this.style.display='none';
+    var rb=document.querySelector('.order-card .ribbon');if(rb)rb.style.display='none';
+    $('orderOk').style.display='flex';
+  });
+
+  /* маска телефона +7 */
+  document.querySelectorAll('input[type=tel]').forEach(function(phone){phone.addEventListener('input',function(e){
+    var v=e.target.value.replace(/\D/g,'').slice(0,11);
+    if(v.indexOf('8')===0)v='7'+v.slice(1);
+    if(v&&v.indexOf('7')!==0)v='7'+v;
+    var out='+7';
+    if(v.length>1)out+=' ('+v.slice(1,4);
+    if(v.length>=5)out+=') '+v.slice(4,7);
+    if(v.length>=8)out+='-'+v.slice(7,9);
+    if(v.length>=10)out+='-'+v.slice(9,11);
+    e.target.value=v?out:'';
+  })});
+
+  /* шапка + reveal */
+  var hdr=$('hdr');
+  var onScroll=function(){hdr.classList.toggle('scrolled',window.scrollY>30)};
+  onScroll();addEventListener('scroll',onScroll,{passive:true});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
