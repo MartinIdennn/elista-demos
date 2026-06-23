@@ -67,9 +67,9 @@ header.scrolled{position:fixed;top:0;background:rgba(15,19,22,.92);backdrop-filt
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url('img/photo-1.jpg') center/cover no-repeat;animation:slowzoom 22s ease-out forwards}
+.hero-bg{position:absolute;inset:0;background:url('img/photo-1.jpg') center/cover no-repeat;animation:slowzoom 22s ease-out forwards;filter:brightness(.66) contrast(1.07) saturate(1.12)}
 @keyframes slowzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,19,22,.62) 0%,rgba(15,19,22,.18) 42%,rgba(15,19,22,.82) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,19,22,.5) 0%,rgba(15,19,22,.28) 42%,rgba(13,16,20,.9) 100%)}
 .hero-in{position:relative;z-index:2;width:100%;padding:170px 0 150px}
 .hero .eyebrow{color:var(--brass-3)}
 .hero h1{font-size:clamp(54px,8.4vw,108px);font-weight:500;margin-top:22px;letter-spacing:.01em}
